@@ -136,7 +136,7 @@ function Navbar(props: prop) {
 
             <div className='flex justify-end gap-4 text-white z-50 absolute top-3 right-3 '>
                 <div className={props.open ? "flex gap-2" : "hidden"}>
-                    <Link href={"/how-to-use/getting-started"} className='bg-gray-500  gap-2 items-center px-2 rounded-md flex'><span><FaBook /></span>how to use?</Link>
+                    <Link href={"/how-to-use/getting-started"} className='bg-gray-50 max-lg:hidden  gap-2 items-center px-2 rounded-md flex'><span><FaBook /></span>how to use?</Link>
                     <div onClick={() => setVersion("2d")} className='rounded-md bg-gray-500'>
                         <div className='pointer-events-none flex items-center gap-2 p-1 '>
                             <div className='w-7 h-7 relative'>
