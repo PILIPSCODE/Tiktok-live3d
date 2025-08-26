@@ -100,7 +100,6 @@ function IntercationSettings() {
     const gifResource = Resource?.filter((el: ResorceType) => el.name === currentInteraction?.gif)
 
     if (audioResource) {
-      setCheckbox(false)
       const audio = new Audio(`data:${audioResource[0]?.type};base64,` + audioResource[0]?.Base64);
       audio.volume = 0.5;
       audioRef.current = audio;
@@ -128,7 +127,6 @@ function IntercationSettings() {
       return () => {
         audio.removeEventListener("ended", handleEnded);
         audio.pause();
-        setCheckbox(true)
         audio.src = "";
         audioRef.current = null;
       }
