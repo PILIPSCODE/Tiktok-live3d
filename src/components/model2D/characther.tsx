@@ -19,7 +19,7 @@ const Characther2D = () => {
                 }
             })
         }
-    }, [onchat])
+    }, [onchat, ExpressionInteraction, expresion])
 
     useEffect(() => {
         setHairStyleMap(hairStyle)

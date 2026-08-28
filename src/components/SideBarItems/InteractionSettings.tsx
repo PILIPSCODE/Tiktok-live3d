@@ -89,7 +89,7 @@ function IntercationSettings() {
   }
 
   const handleAdd = () => {
-    setExpressionInteraction((prev: any) => [...prev, { expresion: "", command: "" }])
+    setExpressionInteraction((prev: any) => [...prev, { expression: "", command: "" }])
   }
 
 
