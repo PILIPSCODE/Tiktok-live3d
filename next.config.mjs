@@ -30,21 +30,35 @@ const nextConfig = {
     optimizePackageImports: ["icon-library"],
   },
   images: {
-    domains: [
-      "i.ytimg.com",
-      "p16-sign-sg.tiktokcdn.com",
-      "p16-sign-va.tiktokcdn.com",
-      "p16-tiktokcdn-com.akamaized.net",
-      "p16-sign.tiktokcdn.com",
-      "p16-common-sign-useastred.tiktokcdn-eu.com",
-      "p19-sign.tiktokcdn.com",
-      "p16-sign-va.tiktokcdn.com",
-      "p77-sign-sg.tiktokcdn.com",
-      "storage.streamdps.com",
-      "p77-sign-va.tiktokcdn.com",
-      "lf16-tiktok-web.ttwstatic.com",
-      "lf16-tiktok-web.tiktokcdn.com",
-      "p16-common-sign-va.tiktokcdn-us.com",
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "**.tiktokcdn.com",
+      },
+      {
+        protocol: "https",
+        hostname: "**.tiktokcdn-eu.com",
+      },
+      {
+        protocol: "https",
+        hostname: "**.tiktokcdn-us.com",
+      },
+      {
+        protocol: "https",
+        hostname: "**.ttwstatic.com",
+      },
+      {
+        protocol: "https",
+        hostname: "**.akamaized.net",
+      },
+      {
+        protocol: "https",
+        hostname: "i.ytimg.com",
+      },
+      {
+        protocol: "https",
+        hostname: "storage.streamdps.com",
+      },
     ],
   },
 };
