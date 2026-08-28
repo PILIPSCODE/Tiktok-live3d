@@ -32,8 +32,8 @@ function IntercationSettings() {
   const onversionFollow = version === "2d" ? IntercationFollow2d : IntercationFollow
   const setOnVersion = version === "2d" ? SetInteraction2d : SetInteraction
   const property = version === "2d" ? "type" : "audio"
-  const detectmissingShare = onversion[onversionShare][property]
-  const detectmissingFollow = onversion[onversionFollow][property]
+  const detectmissingShare = onversion?.[onversionShare]?.[property]
+  const detectmissingFollow = onversion?.[onversionFollow]?.[property]
 
 
   const handleDeleteInteraction = (index: number) => {
@@ -146,11 +146,11 @@ function IntercationSettings() {
 
     if (Share && (detectmissingShare !== undefined && detectmissingShare !== "")) {
 
-      setInteractionQueue((prev: any) => [...prev, { ...onversion[onversionShare], uniqueId: Share.uniqueId }])
+      setInteractionQueue((prev: any) => [...prev, { ...onversion?.[onversionShare], uniqueId: Share.uniqueId }])
       setShare(null)
     }
     if (Follow && (detectmissingFollow !== undefined && detectmissingFollow !== "")) {
-      setInteractionQueue((prev: any) => [...prev, { ...onversion[onversionFollow], uniqueId: Follow.uniqueId }])
+      setInteractionQueue((prev: any) => [...prev, { ...onversion?.[onversionFollow], uniqueId: Follow.uniqueId }])
       setFollow(null)
     }
   }, [Share, Follow])
