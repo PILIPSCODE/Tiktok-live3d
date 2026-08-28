@@ -199,7 +199,7 @@ function IntercationSettings() {
                 {version === "2d" ?
                   <CustomSelect
                     placeholder="ext.Gif"
-                    options={Resource?.filter((e: any) => e.type.includes("gif"))}
+                    options={Resource?.filter((e: any) => e.type?.includes("gif"))}
                     className='text-xs'
                     defaultValue={e.gif}
                     displayKey="name"
@@ -217,7 +217,7 @@ function IntercationSettings() {
                 }
                 <CustomSelect
                   placeholder="Audio"
-                  options={Resource?.filter((e: any) => e.type.includes("audio"))}
+                  options={Resource?.filter((e: any) => e.type?.includes("audio"))}
                   className='text-xs'
                   defaultValue={e.audio}
                   displayKey="name"
@@ -248,7 +248,7 @@ function IntercationSettings() {
               {version === "2d" ?
                 <CustomSelect
                   placeholder="ext.Gif"
-                  options={Resource?.filter((e: any) => e.type.includes("gif"))}
+                  options={Resource?.filter((e: any) => e.type?.includes("gif"))}
                   className='text-xs'
                   defaultValue={e.gif}
                   displayKey="name"
@@ -268,7 +268,7 @@ function IntercationSettings() {
             <div>
               <CustomSelect
                 placeholder="Audio"
-                options={Resource?.filter((e: any) => e.type.includes("audio"))}
+                options={Resource?.filter((e: any) => e.type?.includes("audio"))}
                 className='text-xs'
                 defaultValue={e.audio}
                 displayKey="name"

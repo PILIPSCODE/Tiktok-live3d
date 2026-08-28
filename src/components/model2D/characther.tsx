@@ -14,7 +14,7 @@ const Characther2D = () => {
     useEffect(() => {
         if (expresion !== "sleeping") {
             ExpressionInteraction.map((e: commandInteraction) => {
-                if (onchat.includes(e.command)) {
+                if (onchat && e.command && onchat.includes(e.command)) {
                     setExpresion(e.expression)
                 }
             })
